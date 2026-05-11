@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: ghcr.io/shra-ddha21/gharsetu-be:latest # Replace with actual image
+        image: shraddha1122/gharsetu-be:bc8dd3ffef7fe02cfd2092ca271f67c8feb639f1
         ports:
         - containerPort: 5000
         envFrom:
