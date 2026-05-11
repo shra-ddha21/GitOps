@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: ghcr.io/shra-ddha21/gharsetu-fe:latest # Replace with actual image
+        image: shraddha1122/gharsetu-fe:23108eefd69d8b8b6cc48e2ca31309f07593ec16
         ports:
         - containerPort: 80
 ---
